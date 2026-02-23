@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Para o Amor da Minha Vida ❤️</title>
+<style>
+body{
+    margin:0;
+    padding:0;
+    background:black;
+    overflow:hidden;
+    font-family:Arial;
+    color:white;
+    text-align:center;
+}
+
+h1{
+    margin-top:20%;
+    font-size:40px;
+    animation: aparecer 3s ease-in-out;
+}
+
+@keyframes aparecer{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+.heart{
+    position:fixed;
+    color:red;
+    font-size:20px;
+    animation: cair 5s linear infinite;
+}
+
+@keyframes cair{
+    0%{transform:translateY(-10vh);}
+    100%{transform:translateY(110vh);}
+}
+
+button{
+    padding:10px 20px;
+    font-size:18px;
+    background:red;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<h1>Eu te amo para todo sempre ❤️</h1>
+
+<button onclick="mostrar()">Clique aqui 💌</button>
+
+<script>
+function mostrar(){
+    alert("Você é a melhor coisa que já aconteceu na minha vida 💖");
+}
+
+function criarCoracao(){
+    const coracao = document.createElement("div");
+    coracao.classList.add("heart");
+    coracao.innerHTML="❤️";
+    coracao.style.left=Math.random()*100+"vw";
+    document.body.appendChild(coracao);
+    setTimeout(()=>{coracao.remove()},5000);
+}
+
+setInterval(criarCoracao,300);
+</script>
+
+</body>
+</html>
